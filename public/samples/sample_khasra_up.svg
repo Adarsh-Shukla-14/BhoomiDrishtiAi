@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400" width="1000" height="1400" style="background:#fffef5; font-family:'Noto Sans Devanagari', 'Inter', sans-serif;">
+  <!-- Border and background -->
+  <rect x="15" y="15" width="970" height="1370" fill="#fffef7" stroke="#cbd5e1" stroke-width="2" rx="4"/>
+  <rect x="25" y="25" width="950" height="1350" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <!-- Watermark -->
+  <text x="500" y="700" font-size="65" fill="rgba(30, 64, 175, 0.04)" font-weight="900" text-anchor="middle" transform="rotate(-35 500 700)">भूलेख उत्तर प्रदेश - उद्धरण खतौनी</text>
+
+  <!-- Official Header -->
+  <g transform="translate(500, 70)" text-anchor="middle">
+    <!-- Ashoka Emblem outline representation -->
+    <circle cx="0" cy="0" r="26" fill="#1e3a8a" opacity="0.9"/>
+    <path d="M-8,-10 L8,-10 L10,6 L-10,6 Z" fill="#ffffff"/>
+    <circle cx="0" cy="-2" r="4" fill="#f59e0b"/>
+    <text y="46" font-size="16" font-weight="bold" fill="#0f172a">राजस्व परिषद, उत्तर प्रदेश सरकार</text>
+    <text y="70" font-size="22" font-weight="bold" fill="#1e3a8a">उद्धरण खतौनी (अधिकार अभिलेख) - प्रपत्र ४५</text>
+    <text y="92" font-size="13" fill="#475569">[ उ० प्र० राजस्व संहिता, २००६ की धारा ३१ / ३२ ]</text>
+  </g>
+
+  <!-- Administrative Details Banner -->
+  <g transform="translate(50, 195)" font-size="14" fill="#0f172a">
+    <rect x="0" y="0" width="900" height="45" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/>
+    <text x="25" y="28"><tspan font-weight="bold">ग्राम का नाम:</tspan> शिवपुर (Shivpur)</text>
+    <text x="250" y="28"><tspan font-weight="bold">परगना:</tspan> कसवार राजा</text>
+    <text x="470" y="28"><tspan font-weight="bold">तहसील:</tspan> पिंडरा (Pindra)</text>
+    <text x="700" y="28"><tspan font-weight="bold">जनपद:</tspan> वाराणसी (Varanasi)</text>
+  </g>
+
+  <!-- Key Record Identifier Card -->
+  <g transform="translate(50, 255)">
+    <rect x="0" y="0" width="900" height="80" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+    <line x1="300" y1="0" x2="300" y2="80" stroke="#94a3b8"/>
+    <line x1="600" y1="0" x2="600" y2="80" stroke="#94a3b8"/>
+
+    <text x="150" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#475569">खाता संख्या (Khata No.)</text>
+    <text x="150" y="60" text-anchor="middle" font-size="24" font-weight="bold" fill="#1e3a8a">००२१४ (00214)</text>
+
+    <text x="450" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#475569">खसरा / गाटा संख्या (Khasra No.)</text>
+    <text x="450" y="60" text-anchor="middle" font-size="24" font-weight="bold" fill="#b91c1c">४१२/१ (412/1)</text>
+
+    <text x="750" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#475569">कुल क्षेत्रफल (Total Area)</text>
+    <text x="750" y="60" text-anchor="middle" font-size="20" font-weight="bold" fill="#047857">०.८०९० हे० (2.00 Acre)</text>
+  </g>
+
+  <!-- Khatauni 13-Column Structured Table -->
+  <g transform="translate(50, 355)">
+    <rect x="0" y="0" width="900" height="680" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+
+    <!-- Column Headers -->
+    <rect x="0" y="0" width="900" height="60" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+    
+    <!-- Vertical Dividers -->
+    <line x1="280" y1="0" x2="280" y2="680" stroke="#94a3b8"/>
+    <line x1="430" y1="0" x2="430" y2="680" stroke="#94a3b8"/>
+    <line x1="560" y1="0" x2="560" y2="680" stroke="#94a3b8"/>
+    <line x1="680" y1="0" x2="680" y2="680" stroke="#94a3b8"/>
+
+    <text x="140" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">खातेदार का नाम / पिता का नाम /</text>
+    <text x="140" y="45" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">निवास स्थान (काश्तकार)</text>
+
+    <text x="355" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">भौमिक अधिकार श्रेणी</text>
+    <text x="355" y="45" text-anchor="middle" font-size="12" fill="#475569">(Classification)</text>
+
+    <text x="495" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">खसरा / गाटा सं०</text>
+    <text x="495" y="45" text-anchor="middle" font-size="12" fill="#475569">(Khasra No.)</text>
+
+    <text x="620" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">क्षेत्रफल (हे.)</text>
+    <text x="620" y="45" text-anchor="middle" font-size="12" fill="#475569">(Area Ha.)</text>
+
+    <text x="790" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">आदेश / नामांतरण / प्रविष्टि</text>
+    <text x="790" y="45" text-anchor="middle" font-size="12" fill="#475569">(Mutations & Orders)</text>
+
+    <!-- Row Data -->
+    <!-- Landowners Column -->
+    <g transform="translate(15, 80)" font-size="14" fill="#0f172a">
+      <text y="20" font-weight="bold">१. रामप्रसाद मिश्र (Ramprasad Mishra)</text>
+      <text y="40" font-size="12" fill="#475569">पिता: स्व० हरिशंकर मिश्र</text>
+      <text y="58" font-size="12" fill="#475569">निवासी: ग्राम शिवपुर, वाराणसी</text>
+      <text y="78" font-size="12" fill="#047857" font-weight="bold">अंश: १/२ (५०%)</text>
+
+      <line x1="0" y1="95" x2="250" y2="95" stroke="#cbd5e1"/>
+
+      <text y="125" font-weight="bold">२. श्यामा देवी (Shyama Devi)</text>
+      <text y="145" font-size="12" fill="#475569">पति: स्व० हरिशंकर मिश्र</text>
+      <text y="163" font-size="12" fill="#475569">निवासी: ग्राम शिवपुर</text>
+      <text y="183" font-size="12" fill="#047857" font-weight="bold">अंश: १/२ (५०%)</text>
+    </g>
+
+    <!-- Classification Column -->
+    <g transform="translate(290, 95)" font-size="13" fill="#0f172a">
+      <text y="20" font-weight="bold">श्रेणी १-क :</text>
+      <text y="42">संक्रमणीय भूमिधर</text>
+      <text y="62">(Bhumidhar with</text>
+      <text y="82">transferable rights)</text>
+      <text y="120" font-size="12" fill="#475569">लगान: ₹ ३२.५०</text>
+    </g>
+
+    <!-- Khasra Column -->
+    <g transform="translate(445, 95)" font-size="14" fill="#0f172a" text-anchor="middle">
+      <text x="50" y="20" font-weight="bold" fill="#b91c1c">४१२/१</text>
+      <text x="50" y="55" font-size="12" fill="#64748b">(कृषि योग्य)</text>
+    </g>
+
+    <!-- Area Column -->
+    <g transform="translate(575, 95)" font-size="14" fill="#047857" font-weight="bold" text-anchor="middle">
+      <text x="45" y="20">०.८०९०</text>
+      <text x="45" y="45" font-size="11" fill="#64748b">(2.00 Acre)</text>
+    </g>
+
+    <!-- Orders & Mutations Column -->
+    <g transform="translate(695, 80)" font-size="12" fill="#0f172a">
+      <rect x="0" y="10" width="190" height="150" fill="#fefce8" stroke="#fef08a" rx="4"/>
+      <text x="10" y="32" font-weight="bold" fill="#854d0e">आदेश नामांतरण सं० ७४१</text>
+      <text x="10" y="52">न्यायालय तहसीलदार पिंडरा</text>
+      <text x="10" y="72">वाद सं०: २०२३/४१२/टी</text>
+      <text x="10" y="92">निर्णय दिनांक: १२/०३/२०२३</text>
+      <text x="10" y="115" font-size="11" fill="#475569">वरासत के आधार पर नाम</text>
+      <text x="10" y="132" font-size="11" fill="#475569">अंकित किया जाता है।</text>
+
+      <rect x="0" y="180" width="190" height="95" fill="#fef2f2" stroke="#fecaca" rx="4"/>
+      <text x="10" y="202" font-weight="bold" fill="#991b1b">बंधक प्रविष्टि (Lien):</text>
+      <text x="10" y="222" font-size="11">भारतीय स्टेट बैंक, शाखा शिवपुर</text>
+      <text x="10" y="240" font-size="11">केसीसी ऋण: ₹ २,००,०००/-</text>
+      <text x="10" y="258" font-size="11">दिनांक: ०८/०७/२०२४</text>
+    </g>
+  </g>
+
+  <!-- Seal & Digital Signature Verification -->
+  <g transform="translate(50, 1060)">
+    <rect x="0" y="0" width="900" height="230" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+    
+    <!-- Circular Seal -->
+    <g transform="translate(130, 115)">
+      <circle cx="0" cy="0" r="50" fill="none" stroke="#1e3a8a" stroke-width="2.5" stroke-dasharray="6,3"/>
+      <circle cx="0" cy="0" r="44" fill="none" stroke="#1e3a8a" stroke-width="1.2"/>
+      <text y="-20" font-size="9" fill="#1e3a8a" font-weight="bold" text-anchor="middle">तहसील कार्यालय पिंडरा</text>
+      <text y="2" font-size="13" fill="#1e3a8a" font-weight="bold" text-anchor="middle">प्रमाणित नकल</text>
+      <text y="22" font-size="8" fill="#1e3a8a" text-anchor="middle">जिला वाराणसी (उ० प्र०)</text>
+    </g>
+
+    <g transform="translate(480, 50)" font-size="12" fill="#334155">
+      <text y="0" font-weight="bold" fill="#0f172a" font-size="14">इलेक्ट्रॉनिक अभिलेख सत्यापन सूचना:</text>
+      <text y="26">यह खतौनी भूलेख पोर्टल (upbhulekh.gov.in) से जनरेटेड है।</text>
+      <text y="46">सुरक्षा कोड: <tspan font-family="'JetBrains Mono', monospace" font-weight="bold" fill="#1e3a8a">UP-VAR-PIN-412-2026-X89K</tspan></text>
+      <text y="68" fill="#047857" font-weight="bold">✓ सूचना प्रौद्योगिकी अधिनियम २००० के अंतर्गत डिजिटल रूप से हस्ताक्षरित।</text>
+      <text y="90" font-size="11">जांच की तिथि एवं समय: 18/02/2026 14:35:22 IST</text>
+      <text y="112" font-size="11" fill="#64748b">नोट: यह अभिलेख किसी न्यायालय में साक्ष्य के रूप में मान्य है।</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="500" y="1330" font-size="12" fill="#64748b" text-anchor="middle">Revenue Department, Government of Uttar Pradesh | DILRMP National Land Records Portal</text>
+</svg>

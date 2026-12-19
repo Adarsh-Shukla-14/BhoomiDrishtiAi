@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400" width="1000" height="1400" style="background:#f5efe1; font-family:'Noto Sans Devanagari', 'Inter', cursive, sans-serif;">
+  <!-- Aged paper tint with mottled texture simulation -->
+  <rect x="15" y="15" width="970" height="1370" fill="#f4ecda" stroke="#c4b59d" stroke-width="2" rx="4"/>
+  <rect x="25" y="25" width="950" height="1350" fill="none" stroke="#786040" stroke-width="1.2"/>
+
+  <!-- Ledger heading -->
+  <g transform="translate(500, 60)" text-anchor="middle">
+    <text y="0" font-size="24" font-weight="bold" fill="#382914">तहसील कार्यालय - नामांतरण पंजी (Mutation Register - Form 6)</text>
+    <text y="26" font-size="14" fill="#695133">मौजा / ग्राम: रामपुर (Rampur) | परगना: सरधना | जिला: मेरठ (Meerut)</text>
+    <text y="48" font-size="12" fill="#8a6e4b">[ हस्तलिखित अभिलेख वर्ष १९८४ - जिल्द क्रमांक ४८ ]</text>
+  </g>
+
+  <!-- Table header -->
+  <g transform="translate(50, 140)">
+    <rect x="0" y="0" width="900" height="60" fill="#e8dac1" stroke="#786040" stroke-width="1.5"/>
+    <line x1="80" y1="0" x2="80" y2="60" stroke="#786040"/>
+    <line x1="200" y1="0" x2="200" y2="60" stroke="#786040"/>
+    <line x1="360" y1="0" x2="360" y2="60" stroke="#786040"/>
+    <line x1="620" y1="0" x2="620" y2="60" stroke="#786040"/>
+
+    <text x="40" y="35" text-anchor="middle" font-size="12" font-weight="bold" fill="#382914">क्रम सं०</text>
+    <text x="140" y="26" text-anchor="middle" font-size="12" font-weight="bold" fill="#382914">नामांतरण सं०</text>
+    <text x="140" y="44" text-anchor="middle" font-size="11" fill="#695133">व दिनांक</text>
+    <text x="280" y="26" text-anchor="middle" font-size="12" font-weight="bold" fill="#382914">खसरा / खाता सं०</text>
+    <text x="280" y="44" text-anchor="middle" font-size="11" fill="#695133">व रकबा (Area)</text>
+    <text x="490" y="35" text-anchor="middle" font-size="12" font-weight="bold" fill="#382914">भूतपूर्व खातेदार का नाम व साकिन</text>
+    <text x="760" y="35" text-anchor="middle" font-size="12" font-weight="bold" fill="#382914">नवीन खातेदार का विवरण व आदेश</text>
+  </g>
+
+  <!-- Register Row 1 (Handwritten cursive simulation) -->
+  <g transform="translate(50, 200)">
+    <rect x="0" y="0" width="900" height="280" fill="#fcf9f0" stroke="#786040" stroke-width="1"/>
+    <line x1="80" y1="0" x2="80" y2="280" stroke="#786040"/>
+    <line x1="200" y1="0" x2="200" y2="280" stroke="#786040"/>
+    <line x1="360" y1="0" x2="360" y2="280" stroke="#786040"/>
+    <line x1="620" y1="0" x2="620" y2="280" stroke="#786040"/>
+
+    <text x="40" y="60" text-anchor="middle" font-size="16" font-weight="bold" fill="#1b120c">१</text>
+    
+    <g transform="translate(90, 45)" fill="#1c2d5a">
+      <text y="0" font-size="18" font-weight="bold">सं० ३४२</text>
+      <text y="24" font-size="12">दिनांक:</text>
+      <text y="44" font-size="13" font-weight="bold">१५/०४/१९८४</text>
+    </g>
+
+    <g transform="translate(215, 45)" fill="#2e190d">
+      <text y="0" font-size="14">खाता सं०: <tspan font-weight="bold">७८</tspan></text>
+      <text y="24" font-size="14">खसरा सं०: <tspan font-weight="bold" fill="#991b1b">५६/२</tspan></text>
+      <text y="48" font-size="13">रकबा: <tspan font-weight="bold">१-४-०</tspan> बीघा</text>
+      <text y="70" font-size="12" fill="#555">(०.३०२५ हेक्टर)</text>
+    </g>
+
+    <g transform="translate(375, 40)" fill="#1c2d5a">
+      <text y="0" font-size="15" font-weight="bold">स्व० बद्रीप्रसाद पुत्र रामलाल</text>
+      <text y="24" font-size="13">जाति: ब्राह्मण, साकिन देह</text>
+      <text y="50" font-size="12" fill="#78350f">कारण नामांतरण: फौत (मृत्यु)</text>
+      <text y="72" font-size="12">मृत्यु तिथि: ०२/०१/१९८४</text>
+    </g>
+
+    <g transform="translate(635, 35)" fill="#1e293b">
+      <text y="0" font-size="14" font-weight="bold" fill="#047857">१. रमेशचंद्र (पुत्र - बालिग)</text>
+      <text y="22" font-size="14" font-weight="bold" fill="#047857">२. दिनेशचंद्र (पुत्र - बालिग)</text>
+      <text y="44" font-size="13">३. कौशल्या देवी (बेवा)</text>
+      <text y="70" font-size="12" fill="#475569">वारिसान बद्रीप्रसाद बतौर बराबर हिस्सा</text>
+
+      <rect x="0" y="90" width="250" height="75" fill="#fef9c3" stroke="#ca8a04" rx="3"/>
+      <text x="10" y="112" font-size="11" font-weight="bold" fill="#854d0e">आदेश तहसीलदार सरधना:</text>
+      <text x="10" y="130" font-size="11">इश्तेहार बाद बिला उज्र वारिसान</text>
+      <text x="10" y="148" font-size="11">का नाम दर्ज होवे।</text>
+
+      <text y="185" font-size="11" fill="#475569">द० तहसीलदार सा० | दिनांक: २०/०५/१९८४</text>
+    </g>
+  </g>
+
+  <!-- Register Row 2 (Sale Deed Mutation) -->
+  <g transform="translate(50, 480)">
+    <rect x="0" y="0" width="900" height="300" fill="#ffffff" stroke="#786040" stroke-width="1"/>
+    <line x1="80" y1="0" x2="80" y2="300" stroke="#786040"/>
+    <line x1="200" y1="0" x2="200" y2="300" stroke="#786040"/>
+    <line x1="360" y1="0" x2="360" y2="300" stroke="#786040"/>
+    <line x1="620" y1="0" x2="620" y2="300" stroke="#786040"/>
+
+    <text x="40" y="60" text-anchor="middle" font-size="16" font-weight="bold" fill="#1b120c">२</text>
+    
+    <g transform="translate(90, 45)" fill="#1c2d5a">
+      <text y="0" font-size="18" font-weight="bold">सं० ३४३</text>
+      <text y="24" font-size="12">दिनांक:</text>
+      <text y="44" font-size="13" font-weight="bold">०४/०९/१९८४</text>
+    </g>
+
+    <g transform="translate(215, 45)" fill="#2e190d">
+      <text y="0" font-size="14">खाता सं०: <tspan font-weight="bold">१०२</tspan></text>
+      <text y="24" font-size="14">खसरा सं०: <tspan font-weight="bold" fill="#991b1b">८९/१</tspan></text>
+      <text y="48" font-size="13">रकबा: <tspan font-weight="bold">२-१०-०</tspan> बीघा</text>
+      <text y="70" font-size="12" fill="#555">(०.६३०० हेक्टर)</text>
+    </g>
+
+    <g transform="translate(375, 40)" fill="#1c2d5a">
+      <text y="0" font-size="15" font-weight="bold">किशनलाल पुत्र मोहनलाल</text>
+      <text y="24" font-size="13">जाति: अहीर, साकिन रामपुर</text>
+      <text y="50" font-size="12" fill="#78350f">कारण नामांतरण: बैनामा (Sale Deed)</text>
+      <text y="72" font-size="12">रजिस्ट्री सं०: १८२१ दिनांक २२/०७/८४</text>
+    </g>
+
+    <g transform="translate(635, 35)" fill="#1e293b">
+      <text y="0" font-size="14" font-weight="bold" fill="#047857">हकीकत सिंह पुत्र करतार सिंह</text>
+      <text y="22" font-size="13">साकिन सरधना (क्रेता)</text>
+
+      <rect x="0" y="55" width="250" height="90" fill="#f0fdf4" stroke="#86efac" rx="3"/>
+      <text x="10" y="75" font-size="11" font-weight="bold" fill="#166534">आदेश नायब तहसीलदार:</text>
+      <text x="10" y="93" font-size="11">बैनामा मुबलिग ₹४५,०००/- की रू से</text>
+      <text x="10" y="111" font-size="11">बिक्रेता का नाम खारिज होकर</text>
+      <text x="10" y="129" font-size="11">क्रेता का नाम दर्ज हो।</text>
+    </g>
+  </g>
+
+  <!-- Bottom Archival Stamp & Signatures -->
+  <g transform="translate(50, 800)">
+    <rect x="0" y="0" width="900" height="200" fill="#f9f5ea" stroke="#786040" stroke-width="1"/>
+    <!-- Stamp -->
+    <g transform="translate(160, 100)">
+      <rect x="-70" y="-40" width="140" height="80" fill="none" stroke="#7f1d1d" stroke-width="2" rx="4"/>
+      <text y="-18" font-size="11" font-weight="bold" fill="#7f1d1d" text-anchor="middle">अभिलेखपाल कार्यालय</text>
+      <text y="2" font-size="13" font-weight="bold" fill="#7f1d1d" text-anchor="middle">जिला अभिलेखागार</text>
+      <text y="20" font-size="10" fill="#7f1d1d" text-anchor="middle">मेरठ, उत्तर प्रदेश</text>
+    </g>
+
+    <g transform="translate(480, 50)" font-size="13" fill="#382914">
+      <text y="0" font-weight="bold">प्रमाणित नकल बाबत नामांतरण पंजी:</text>
+      <text y="26">सत्यापित किया जाता है कि यह प्रतिलिपि मूल रजिस्टर जिल्द ४८ के पृष्ठ ७२</text>
+      <text y="48">की अक्षरसः नकल है।</text>
+      <text y="76" font-size="12" fill="#78350f">हस्ताक्षर कानूनगो / राजस्व निरीक्षक | दिनांक: २५/०१/२०२६</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="500" y="1320" font-size="12" fill="#695133" text-anchor="middle">Archived Revenue Mutation Register | National Archives & DILRMP Digitization Stream</text>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" style="background:#f4ede1; font-family:'Noto Sans Devanagari', 'Inter', sans-serif;">
+  <!-- Grid background simulating survey grid -->
+  <defs>
+    <pattern id="survey-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#d5c8b0" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="900" fill="#f5ede0"/>
+  <rect width="1200" height="900" fill="url(#survey-grid)"/>
+  <rect x="20" y="20" width="1160" height="860" fill="none" stroke="#6d5438" stroke-width="2"/>
+
+  <!-- North Arrow and Scale -->
+  <g transform="translate(1120, 90)">
+    <circle cx="0" cy="0" r="30" fill="#ffffff" stroke="#6d5438" stroke-width="1.5"/>
+    <path d="M0,-24 L7,10 L0,5 L-7,10 Z" fill="#b91c1c"/>
+    <text x="0" y="-30" font-size="14" font-weight="bold" fill="#000" text-anchor="middle">उत्तर (N)</text>
+  </g>
+
+  <!-- Title Banner -->
+  <g transform="translate(600, 55)" text-anchor="middle">
+    <text y="0" font-size="22" font-weight="bold" fill="#382914">भू-नक्शा / गाव भूमापन नकाशा (Village Cadastral Survey Map)</text>
+    <text y="24" font-size="13" fill="#695133">गाव: शिंदवणे | तालुका: हवेली | जिल्हा: पुणे | प्रमाण: १ : २००० (Scale 1:2000)</text>
+  </g>
+
+  <!-- Natural features: River / Nala -->
+  <path d="M 50,650 Q 250,550 450,680 T 850,580 T 1150,750" fill="none" stroke="#38bdf8" stroke-width="28" stroke-linecap="round" opacity="0.6"/>
+  <text x="320" y="600" font-size="13" fill="#0284c7" font-weight="bold" transform="rotate(-15 320 600)">नाला / ओढा (Natural Stream)</text>
+
+  <!-- Road / Cart Track -->
+  <path d="M 120,120 Q 300,320 600,420 T 1100,450" fill="none" stroke="#d97706" stroke-width="14" stroke-dasharray="12,6"/>
+  <text x="750" y="410" font-size="12" fill="#92400e" font-weight="bold">सार्वजनिक रस्ता (Cart Track 20 ft)</text>
+
+  <!-- Cadastral Land Parcels (Polygons) -->
+  <!-- Parcel 245 -->
+  <polygon points="150,180 320,160 380,310 180,340" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+  <text x="250" y="250" font-size="20" font-weight="bold" fill="#047857" text-anchor="middle">२४५</text>
+  <text x="250" y="275" font-size="11" fill="#065f46" text-anchor="middle">१.१० हे.</text>
+
+  <!-- Parcel 246 -->
+  <polygon points="320,160 520,140 560,290 380,310" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+  <text x="440" y="230" font-size="20" font-weight="bold" fill="#047857" text-anchor="middle">२४६</text>
+  <text x="440" y="255" font-size="11" fill="#065f46" text-anchor="middle">१.३० हे.</text>
+
+  <!-- Target Parcel 247/3 (Highlighted) -->
+  <polygon points="380,310 560,290 620,460 410,480" fill="#fef3c7" stroke="#d97706" stroke-width="3.5"/>
+  <text x="490" y="380" font-size="22" font-weight="bold" fill="#b45309" text-anchor="middle">२४७/३</text>
+  <text x="490" y="405" font-size="12" font-weight="bold" fill="#78350f" text-anchor="middle">१.५० हे. (Target)</text>
+
+  <!-- Parcel 247/1 -->
+  <polygon points="560,290 750,270 780,410 620,460" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+  <text x="680" y="350" font-size="18" font-weight="bold" fill="#047857" text-anchor="middle">२४७/१</text>
+  <text x="680" y="375" font-size="11" fill="#065f46" text-anchor="middle">०.९५ हे.</text>
+
+  <!-- Parcel 247/2 (Disputed Boundary Anomaly) -->
+  <polygon points="410,480 620,460 590,620 360,610" fill="#fee2e2" stroke="#dc2626" stroke-width="3" stroke-dasharray="8,4"/>
+  <text x="490" y="540" font-size="20" font-weight="bold" fill="#b91c1c" text-anchor="middle">२४७/२</text>
+  <text x="490" y="565" font-size="11" font-weight="bold" fill="#991b1b" text-anchor="middle">⚠️ वादग्रस्त (Disputed)</text>
+
+  <!-- Parcel 248 -->
+  <polygon points="750,270 940,250 970,390 780,410" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+  <text x="860" y="330" font-size="20" font-weight="bold" fill="#047857" text-anchor="middle">२४८</text>
+  <text x="860" y="355" font-size="11" fill="#065f46" text-anchor="middle">१.७५ हे.</text>
+
+  <!-- Parcel 249 (Forest boundary) -->
+  <polygon points="780,410 970,390 1020,580 820,590" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+  <text x="890" y="490" font-size="18" font-weight="bold" fill="#166534" text-anchor="middle">२४९ (वन क्षेत्र)</text>
+
+  <!-- Legend Box -->
+  <g transform="translate(60, 720)">
+    <rect width="280" height="130" fill="#ffffff" stroke="#6d5438" stroke-width="1" rx="4"/>
+    <text x="15" y="24" font-size="12" font-weight="bold" fill="#000">संकेत सूची (Legend):</text>
+    
+    <rect x="15" y="36" width="16" height="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+    <text x="40" y="47" font-size="11">प्रमाणित भूखंड (Verified Parcel)</text>
+
+    <rect x="15" y="58" width="16" height="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="40" y="69" font-size="11">सध्या तपासणीत (Under Review)</text>
+
+    <rect x="15" y="80" width="16" height="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="40" y="91" font-size="11">अतिक्रमण / वादग्रस्त (Disputed/Anomaly)</text>
+
+    <line x1="15" y1="110" x2="31" y2="110" stroke="#d97706" stroke-width="3" stroke-dasharray="4,2"/>
+    <text x="40" y="114" font-size="11">वहिवाट रस्ता (Road Boundary)</text>
+  </g>
+
+  <!-- Footer Seal -->
+  <g transform="translate(980, 800)">
+    <circle cx="0" cy="0" r="42" fill="none" stroke="#6d5438" stroke-width="2" stroke-dasharray="4,2"/>
+    <text y="-8" font-size="9" fill="#6d5438" font-weight="bold" text-anchor="middle">भूमी अभिलेख उपअधीक्षक</text>
+    <text y="8" font-size="10" fill="#6d5438" font-weight="bold" text-anchor="middle">पुणे जिल्हा</text>
+    <text y="24" font-size="8" fill="#6d5438" text-anchor="middle">DILRMP Certified GIS</text>
+  </g>
+</svg>

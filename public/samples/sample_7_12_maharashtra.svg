@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400" width="1000" height="1400" style="background:#fcfaf2; font-family:'Noto Sans Devanagari', 'Inter', sans-serif;">
+  <defs>
+    <filter id="paper-texture" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.04 0" in="noise" result="coloredNoise"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <!-- Paper background with aged edge effect -->
+  <rect x="15" y="15" width="970" height="1370" fill="#fbf9f0" stroke="#d4cbb8" stroke-width="2" rx="4"/>
+  <rect x="25" y="25" width="950" height="1350" fill="none" stroke="#8b6e4e" stroke-width="1.5" stroke-dasharray="8,4"/>
+
+  <!-- Watermark -->
+  <text x="500" y="700" font-size="70" fill="rgba(16, 185, 129, 0.05)" font-weight="900" text-anchor="middle" transform="rotate(-35 500 700)">महाराष्ट्र शासन - सातबारा ७/१२</text>
+
+  <!-- Official Header -->
+  <g transform="translate(500, 70)" text-anchor="middle">
+    <circle cx="0" cy="0" r="28" fill="#1b5e20" opacity="0.9"/>
+    <path d="M-10,-12 L10,-12 L12,4 L-12,4 Z" fill="#ffffff"/>
+    <circle cx="0" cy="-3" r="5" fill="#f59e0b"/>
+    <text y="48" font-size="14" font-weight="bold" fill="#332a1e" letter-spacing="1">महाराष्ट्र शासन - महसूल व वन विभाग</text>
+    <text y="70" font-size="22" font-weight="bold" fill="#1b5e20">गाव नमुना सात (७) - अधिकार अभिलेख पत्रक</text>
+    <text y="92" font-size="13" fill="#665743">[ महाराष्ट्र जमीन महसूल अधिकार अभिलेख आणि नोंदवह्या नियम, १९७१ मधील नियम ३, ५, ६ व ७ ]</text>
+  </g>
+
+  <!-- Administrative Jurisdiction Box -->
+  <g transform="translate(50, 200)" font-size="14" fill="#2d2417">
+    <rect x="0" y="0" width="900" height="42" fill="#f4eedb" stroke="#8b6e4e" stroke-width="1"/>
+    <text x="25" y="26"><tspan font-weight="bold">गाव:</tspan> शिंदवणे (Shindwane)</text>
+    <text x="250" y="26"><tspan font-weight="bold">तलाठी सज्जा:</tspan> उरुळी कांचन</text>
+    <text x="490" y="26"><tspan font-weight="bold">तालुका:</tspan> हवेली (Haveli)</text>
+    <text x="710" y="26"><tspan font-weight="bold">जिल्हा:</tspan> पुणे (Pune)</text>
+  </g>
+
+  <!-- Land Parcel & Survey Identification Header -->
+  <g transform="translate(50, 260)">
+    <rect x="0" y="0" width="900" height="85" fill="#f9f5ea" stroke="#8b6e4e" stroke-width="1"/>
+    <line x1="280" y1="0" x2="280" y2="85" stroke="#8b6e4e"/>
+    <line x1="580" y1="0" x2="580" y2="85" stroke="#8b6e4e"/>
+
+    <text x="140" y="28" text-anchor="middle" font-size="13" font-weight="bold" fill="#665743">भूमापन क्रमांक / हिस्सा क्र.</text>
+    <text x="140" y="65" text-anchor="middle" font-size="24" font-weight="bold" fill="#b91c1c">२४७ / ३ (247/3)</text>
+
+    <text x="430" y="28" text-anchor="middle" font-size="13" font-weight="bold" fill="#665743">भू-धारणा पद्धती (Tenancy)</text>
+    <text x="430" y="60" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">भोगवटादार वर्ग - १ (Class-1)</text>
+
+    <text x="740" y="28" text-anchor="middle" font-size="13" font-weight="bold" fill="#665743">खाते क्रमांक (Khata No.)</text>
+    <text x="740" y="65" text-anchor="middle" font-size="22" font-weight="bold" fill="#047857">११८४ (1184)</text>
+  </g>
+
+  <!-- Area & Land Classification Table -->
+  <g transform="translate(50, 360)">
+    <rect x="0" y="0" width="900" height="150" fill="#ffffff" stroke="#8b6e4e" stroke-width="1"/>
+    <!-- Horizontal lines -->
+    <line x1="0" y1="35" x2="900" y2="35" stroke="#8b6e4e"/>
+    <line x1="0" y1="75" x2="900" y2="75" stroke="#8b6e4e"/>
+    <line x1="0" y1="115" x2="900" y2="115" stroke="#8b6e4e"/>
+
+    <!-- Vertical lines -->
+    <line x1="300" y1="0" x2="300" y2="150" stroke="#8b6e4e"/>
+    <line x1="500" y1="0" x2="500" y2="150" stroke="#8b6e4e"/>
+    <line x1="700" y1="0" x2="700" y2="150" stroke="#8b6e4e"/>
+
+    <!-- Header -->
+    <text x="150" y="24" text-anchor="middle" font-size="13" font-weight="bold" fill="#332a1e">जमिनीचे स्थानिक नाव व वर्ग</text>
+    <text x="400" y="24" text-anchor="middle" font-size="13" font-weight="bold" fill="#332a1e">क्षेत्र (हे. आर. चौ.मी.)</text>
+    <text x="600" y="24" text-anchor="middle" font-size="13" font-weight="bold" fill="#332a1e">आकारणी (रुपये . पैसे)</text>
+    <text x="800" y="24" text-anchor="middle" font-size="13" font-weight="bold" fill="#332a1e">जुडी किंवा विशेष कर</text>
+
+    <!-- Rows -->
+    <text x="25" y="58" font-size="13" fill="#1e293b">जिरायत (Unirrigated Agricultural)</text>
+    <text x="400" y="58" text-anchor="middle" font-size="15" font-weight="bold" fill="#047857">१.४५.०० (1.4500 Ha / 3.58 Acre)</text>
+    <text x="600" y="58" text-anchor="middle" font-size="14">१४.८५</text>
+    <text x="800" y="58" text-anchor="middle" font-size="14">-</text>
+
+    <text x="25" y="98" font-size="13" fill="#1e293b">पोटखराब (वर्ग 'अ' व 'ब')</text>
+    <text x="400" y="98" text-anchor="middle" font-size="14">०.०५.०० (0.0500 Ha)</text>
+    <text x="600" y="98" text-anchor="middle" font-size="14">-</text>
+    <text x="800" y="98" text-anchor="middle" font-size="14">-</text>
+
+    <text x="25" y="138" font-size="13" font-weight="bold" fill="#1e293b">एकूण क्षेत्र (Total Area)</text>
+    <text x="400" y="138" text-anchor="middle" font-size="16" font-weight="bold" fill="#b91c1c">१.५०.०० (1.5000 Ha / 3.70 Acre)</text>
+    <text x="600" y="138" text-anchor="middle" font-size="15" font-weight="bold">१४.८५</text>
+    <text x="800" y="138" text-anchor="middle" font-size="14">निरंक</text>
+  </g>
+
+  <!-- Khatedar (Owners) & Mutation Rights Register (Gaon Namuna 7 Section) -->
+  <g transform="translate(50, 530)">
+    <rect x="0" y="0" width="530" height="420" fill="#ffffff" stroke="#8b6e4e" stroke-width="1"/>
+    <rect x="0" y="0" width="530" height="35" fill="#f4eedb" stroke="#8b6e4e" stroke-width="1"/>
+    <text x="265" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b5e20">खातेदारांचे नाव व हिस्सा (Landowner Details)</text>
+
+    <g transform="translate(20, 60)" font-size="14" fill="#1e293b">
+      <text y="0" font-weight="bold">१) तुकाराम बाबुराव पाटील (Tukaram Baburao Patil)</text>
+      <text y="22" font-size="12" fill="#64748b">हिस्सा: १/२ (50.00%) | आधार हॅश: SHA256:8f4a...92b1</text>
+
+      <text y="60" font-weight="bold">२) सुरेश बाबुराव पाटील (Suresh Baburao Patil)</text>
+      <text y="82" font-size="12" fill="#64748b">हिस्सा: १/४ (25.00%) | आधार हॅश: SHA256:3c19...41d7</text>
+
+      <text y="120" font-weight="bold">३) वंदना प्रकाश जगताप (Vandana Prakash Jagtap)</text>
+      <text y="142" font-size="12" fill="#64748b">हिस्सा: १/४ (25.00%) | वारस हक्क (Legal Heir)</text>
+
+      <line x1="0" y1="165" x2="490" y2="165" stroke="#e2e8f0" stroke-width="1"/>
+
+      <text y="195" font-weight="bold" fill="#047857">फेरफार नोंदी (Mutation History Entries):</text>
+      <text y="220" font-size="13">नोंद क्र. ४२८१ (फेरफार दिनांक: १४/०८/२०१८) - वारस नोंद मंजूर</text>
+      <text y="245" font-size="13">नोंद क्र. ५८९२ (फेरफार दिनांक: ०२/११/२०२१) - बँक बोजा नोंद</text>
+      <text y="270" font-size="13">नोंद क्र. ६१०४ (फेरफार दिनांक: १९/०१/२०२४) - पोटहिस्सा विभाजन</text>
+    </g>
+  </g>
+
+  <!-- Other Rights / Encumbrance / Bank Boja (Gaon Namuna 12 Section) -->
+  <g transform="translate(590, 530)">
+    <rect x="0" y="0" width="360" height="420" fill="#ffffff" stroke="#8b6e4e" stroke-width="1"/>
+    <rect x="0" y="0" width="360" height="35" fill="#f4eedb" stroke="#8b6e4e" stroke-width="1"/>
+    <text x="180" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#b91c1c">इतर हक्क व बोजा (Liabilities / Encumbrance)</text>
+
+    <g transform="translate(20, 60)" font-size="13" fill="#1e293b">
+      <rect x="0" y="0" width="320" height="90" fill="#fef2f2" stroke="#fca5a5" stroke-width="1" rx="4"/>
+      <text x="12" y="24" font-weight="bold" fill="#991b1b">⚠️ बँक बोजा नोंद (Mortgage Lien):</text>
+      <text x="12" y="46" font-size="12">बँक ऑफ महाराष्ट्र, शाखा उरुळी</text>
+      <text x="12" y="66" font-size="12">पीक कर्ज रक्कम: ₹ ४,५०,०००/-</text>
+
+      <g transform="translate(0, 110)">
+        <text y="20" font-weight="bold" fill="#332a1e">विहीर / बागायत हक्क:</text>
+        <text y="42" font-size="12">सामायिक विहीर क्रमांक २ मधील १/२ पाणी हक्क</text>
+        <text y="70" font-weight="bold" fill="#332a1e">रस्ता वहिवाट हक्क:</text>
+        <text y="92" font-size="12">पूर्वेकडील सर्व्हे २४६ च्या बांधावरून वहिवाट</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crops Inspection Record (Pik Pahani - Form 12) -->
+  <g transform="translate(50, 970)">
+    <rect x="0" y="0" width="900" height="150" fill="#ffffff" stroke="#8b6e4e" stroke-width="1"/>
+    <rect x="0" y="0" width="900" height="32" fill="#f4eedb" stroke="#8b6e4e" stroke-width="1"/>
+    <text x="450" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="#332a1e">गाव नमुना १२ - पिकांची नोंदवही (Crop Details 2025-26)</text>
+    
+    <line x1="0" y1="65" x2="900" y2="65" stroke="#8b6e4e"/>
+    <line x1="150" y1="32" x2="150" y2="150" stroke="#8b6e4e"/>
+    <line x1="350" y1="32" x2="350" y2="150" stroke="#8b6e4e"/>
+    <line x1="550" y1="32" x2="550" y2="150" stroke="#8b6e4e"/>
+    <line x1="720" y1="32" x2="720" y2="150" stroke="#8b6e4e"/>
+
+    <text x="75" y="52" text-anchor="middle" font-size="12" font-weight="bold">वर्ष / हंगाम</text>
+    <text x="250" y="52" text-anchor="middle" font-size="12" font-weight="bold">पिकाचे नाव</text>
+    <text x="450" y="52" text-anchor="middle" font-size="12" font-weight="bold">लागवडीखालील क्षेत्र</text>
+    <text x="635" y="52" text-anchor="middle" font-size="12" font-weight="bold">जलसिंचन साधन</text>
+    <text x="810" y="52" text-anchor="middle" font-size="12" font-weight="bold">शेरा</text>
+
+    <text x="75" y="95" text-anchor="middle" font-size="13">२०२५-२६ (खरीप)</text>
+    <text x="250" y="95" text-anchor="middle" font-size="14" font-weight="bold" fill="#047857">ऊस (Sugarcane)</text>
+    <text x="450" y="95" text-anchor="middle" font-size="14">०.९०.०० हेक्टर</text>
+    <text x="635" y="95" text-anchor="middle" font-size="13">विहीर (Well)</text>
+    <text x="810" y="95" text-anchor="middle" font-size="13">उत्तम</text>
+
+    <text x="75" y="130" text-anchor="middle" font-size="13">२०२५-२६ (रब्बी)</text>
+    <text x="250" y="130" text-anchor="middle" font-size="14" font-weight="bold" fill="#047857">गहू (Wheat)</text>
+    <text x="450" y="130" text-anchor="middle" font-size="14">०.५५.०० हेक्टर</text>
+    <text x="635" y="130" text-anchor="middle" font-size="13">ठिबक सिंचन (Drip)</text>
+    <text x="810" y="130" text-anchor="middle" font-size="13">सर्वसाधारण</text>
+  </g>
+
+  <!-- Official Stamps & Verification Signatures -->
+  <g transform="translate(50, 1140)">
+    <rect x="0" y="0" width="900" height="150" fill="#fdfbf7" stroke="#8b6e4e" stroke-width="1"/>
+    
+    <!-- Red Revenue Department Rubber Stamp -->
+    <g transform="translate(140, 75)">
+      <circle cx="0" cy="0" r="46" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,3"/>
+      <circle cx="0" cy="0" r="41" fill="none" stroke="#dc2626" stroke-width="1.2"/>
+      <text y="-20" font-size="9" fill="#dc2626" font-weight="bold" text-anchor="middle">तलाठी कार्यालय उरुळी कांचन</text>
+      <text y="0" font-size="11" fill="#dc2626" font-weight="900" text-anchor="middle">प्रमाणित प्रत</text>
+      <text y="16" font-size="8" fill="#dc2626" text-anchor="middle">पुणे महसूल विभाग</text>
+      <text y="28" font-size="8" fill="#dc2626" text-anchor="middle">दिनांक: 12/01/2026</text>
+    </g>
+
+    <g transform="translate(500, 45)" font-size="12" fill="#475569">
+      <text y="0" font-weight="bold" fill="#1e293b">डिजिटल स्वाक्षरी विवरण (Digital Signature Details):</text>
+      <text y="22">स्वाक्षरीकर्ता: तलाठी / मंडळ अधिकारी, हवेली उपविभाग</text>
+      <text y="42">डिजिटल प्रमाणपत्र अनुक्रमांक: MH-REV-2026-981247-PUN</text>
+      <text y="62" fill="#047857" font-weight="bold">✓ हा संगणकीकृत सातबारा महाभूमी (MahaBhulekh) प्रणालीद्वारे निर्गमित आहे.</text>
+      <text y="82" font-size="11">सदर उताऱ्यास कोणत्याही स्वाक्षरी अथवा शिक्क्याची आवश्यकता नाही.</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="500" y="1320" font-size="12" fill="#64748b" text-anchor="middle">Digital India Land Records Modernization Programme (DILRMP) | NIC Land Records Portal</text>
+</svg>
