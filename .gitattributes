@@ -1,0 +1,6 @@
+﻿# Use consistent LF line endings for documentation and Git configuration.
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

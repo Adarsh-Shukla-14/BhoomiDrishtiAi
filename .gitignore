@@ -1,4 +1,4 @@
-# Logs
+﻿# Logs
 logs
 *.log
 npm-debug.log*
@@ -7,9 +7,12 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+
+# Local files
 *.local
 
 # Editor directories and files
@@ -27,10 +30,9 @@ dist-ssr
 .env
 .env.*
 !.env.example
+
+# Local Firebase configuration and security rules
 .firebaserc
-node_modules/
-dist/
-dist-ssr/
 firebase.json
 firestore.rules
 storage.rules
